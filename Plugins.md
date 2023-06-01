@@ -1,13 +1,13 @@
-![Tile Layer](tilelayerjs.github.io/TileLayer/img/logo.png) ~ v1.0-beta
+![Tile Layer](https://github.com/TileLayerJS/TileLayer/blob/main/img/logo.png) - v0.1
 # Plugins
 
-Tile Layer has plugin support via Userscripts using the JavaScript programming language. To run / create userscripts, you need a userscript manager browser extension (e.g. [Tampermonkey](https://www.tampermonkey.net/index.php), [Greasemonkey](https://www.greasespot.net/), [Violentmonkey](https://violentmonkey.github.io/), etc).
+Tile Layer supports plugins through Userscripts, which use the JavaScript programming language. To run / create userscripts, you need a userscript manager browser extension (e.g. [Tampermonkey](https://www.tampermonkey.net/index.php), [Greasemonkey](https://www.greasespot.net/), [Violentmonkey](https://violentmonkey.github.io/), etc).
+
+Tile Layer's Plugin API allows for toolbar tabs and buttons to be created, as well as custom menus. See [Example Plugin.user.js](https://github.com/TileLayerJS/Plugins/blob/main/Example%20Plugin.user.js) for a guide on how to use the API.
 
 
 ## Documentation
-See [Plugins/Example Plugin.user.js](https://github.com/TileLayerJS/Plugins/blob/main/Example%20Plugin.user.js) for a more in-depth explanation.
-[Tile Layer/plugin.js](https://github.com/TileLayerJS/TileLayer/blob/main/plugin.js)
-
+API source code can be found in [plugin.js](https://github.com/TileLayerJS/TileLayer/blob/main/plugin.js).
 
 
 ***
